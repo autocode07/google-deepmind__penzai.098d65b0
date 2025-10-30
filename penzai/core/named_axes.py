@@ -390,10 +390,10 @@ def _wrap_array_method(name):
 
 @struct.pytree_dataclass
 class _StaticThunk(struct.Struct):
-  value: Any = dataclasses.field(metadata={"pytree_node": False})
+    value: Any = dataclasses.field(metadata={'pytree_node': False})
 
-  def unwrap(self):
-    return self.value
+    def unwrap(self):
+        return self.value
 
 
 @struct.pytree_dataclass
